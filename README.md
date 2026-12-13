@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/mohammednaveen/LC---logbook/tree/master/0242-valid-anagram) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/mohammednaveen/LC---logbook/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0771-jewels-and-stones](https://github.com/mohammednaveen/LC---logbook/tree/master/0771-jewels-and-stones) |
+| [1844-replace-all-digits-with-characters](https://github.com/mohammednaveen/LC---logbook/tree/master/1844-replace-all-digits-with-characters) |
 | [2325-decode-the-message](https://github.com/mohammednaveen/LC---logbook/tree/master/2325-decode-the-message) |
 | [2942-find-words-containing-character](https://github.com/mohammednaveen/LC---logbook/tree/master/2942-find-words-containing-character) |
 ## Stack
