@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/mohammednaveen/LC---logbook/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/mohammednaveen/LC---logbook/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/mohammednaveen/LC---logbook/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/mohammednaveen/LC---logbook/tree/master/0319-bulb-switcher) |
 | [1486-xor-operation-in-an-array](https://github.com/mohammednaveen/LC---logbook/tree/master/1486-xor-operation-in-an-array) |
 | [2413-smallest-even-multiple](https://github.com/mohammednaveen/LC---logbook/tree/master/2413-smallest-even-multiple) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/mohammednaveen/LC---logbook/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -203,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mohammednaveen/LC---logbook/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/mohammednaveen/LC---logbook/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
